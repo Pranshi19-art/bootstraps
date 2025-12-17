@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutureVision | One Day in the Future</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --neon-blue: #00d4ff;
+            --dark-bg: #0b0e14;
+            --card-bg: #1a1d24;
+        }
+
+        body {
+            padding-top: 90px;
+            background-color: var(--dark-bg);
+            color: #e0e0e0;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: rgba(11, 14, 20, 0.95);
+            border-bottom: 1px solid var(--neon-blue);
+            backdrop-filter: blur(10px);
+        }
+
+        /* Cards */
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid #2c2f36;
+            color: #fff;
+            transition: all 0.35s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: var(--neon-blue);
+            box-shadow: 0 12px 35px rgba(0, 212, 255, 0.18);
+        }
+
+        .card-title {
+            color: var(--neon-blue);
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .card-body {
+            padding: 2.5rem;
+        }
+
+        /* Page Sections */
+        .content-section {
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .content-section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Spinner */
+        .spinner-container {
+            display: none;
+            justify-content: center;
+            margin: 60px 0;
+        }
+
+        /* Pagination */
+        .pagination .page-link {
+            background-color: var(--card-bg);
+            border: 1px solid #333;
+            color: var(--neon-blue);
+        }
+
+        .pagination .page-link:hover {
+            background-color: var(--neon-blue);
+            color: #000;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#" onclick="showPage(1)">
+                FUTURE<span style="color: var(--neon-blue)">VISION</span>
+            </a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" onclick="showPage(1)">Intro</a></li>
+                    <li class="nav-item"><a class="nav-link" onclick="showPage(2)">Tech</a></li>
+                    <li class="nav-item"><a class="nav-link" onclick="showPage(3)">Transport</a></li>
+                    <li class="nav-item"><a class="nav-link" onclick="showPage(4)">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" onclick="showPage(5)">Work</a></li>
+                    <li class="nav-item"><a class="nav-link" onclick="showPage(7)">Environment</a></li>
+                    <li class="nav-item"><a class="nav-link" onclick="showPage(9)">Conclusion</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+
+        <!-- Spinner -->
+        <div id="spinner" class="spinner-container">
+            <div class="spinner-border text-info" role="status"></div>
+        </div>
+
+        <!-- PAGE 1 -->
+        <div id="page1" class="content-section active">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h2 class="card-title mb-3">Introduction</h2>
+                    <p>The human imagination has always been drawn to the future. Ever since ancient times, people have
+                        wondered what life might be like in the years to come</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE 2 -->
+        <div id="page2" class="content-section">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h2 class="card-title mb-3">Future Technology and Daily Life</h2>
+                    <p>One of the most visible changes in the future will be the integration of technology into daily
+                        life. Homes will adapt to the needs and moods of their inhabitants</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE 3 -->
+        <div id="page3" class="content-section">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h2 class="card-title mb-3">Transportation and Infrastructure</h2>
+                    <p>Transportation in the future will be radically different. Flying cars and self-driving vehicles
+                        will dominate city streets and skies</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE 4 -->
+        <div id="page4" class="content-section">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h2 class="card-title mb-3">Education and Learning</h2>
+                    <p>Traditional classrooms will be replaced by holographic learning environments, where students can
+                        interact with 3D historical events</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE 5 -->
+        <div id="page5" class="content-section">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h2 class="card-title mb-3">Work and Professions</h2>
+                    <p>The professional world will undergo dramatic transformation. Remote work will become immersive
+                        through virtual reality and holographic interfaces</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE 7 -->
+        <div id="page7" class="content-section">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h2 class="card-title mb-3">Environment and Sustainability</h2>
+                    <p>Renewable energy and advanced waste management will dominate. Buildings will generate more energy
+                        than they consume</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE 9 -->
+        <div id="page9" class="content-section">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h2 class="card-title mb-3">Conclusion</h2>
+                    <p>Ultimately, the future is not a distant place but a canvas for human imagination, where every
+                        idea contributes to a harmonious world</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGINATION -->
+        <nav class="mt-5">
+            <ul class="pagination justify-content-center">
+                <li class="page-item"><a class="page-link" onclick="showPage(1)">1</a></li>
+                <li class="page-item"><a class="page-link" onclick="showPage(2)">2</a></li>
+                <li class="page-item"><a class="page-link" onclick="showPage(3)">3</a></li>
+                <li class="page-item"><a class="page-link" onclick="showPage(4)">4</a></li>
+                <li class="page-item"><a class="page-link" onclick="showPage(5)">5</a></li>
+                <li class="page-item"><a class="page-link" onclick="showPage(7)">7</a></li>
+                <li class="page-item"><a class="page-link" onclick="showPage(9)">9</a></li>
+            </ul>
+        </nav>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        function showPage(pageNumber) {
+            const sections = document.querySelectorAll('.content-section');
+            const spinner = document.getElementById('spinner');
+
+            sections.forEach(s => s.classList.remove('active'));
+            spinner.style.display = 'flex';
+
+            setTimeout(() => {
+                spinner.style.display = 'none';
+                const page = document.getElementById('page' + pageNumber);
+                if (page) {
+                    page.classList.add('active');
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                }
+            }, 350);
+        }
+    </script>
+
+</body>
+
+</html>
